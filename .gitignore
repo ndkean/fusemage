@@ -1,0 +1,10 @@
+build/
+*.o
+
+*.aseprite
+*.tiled-project
+*.tiled-session
+
+.idea/
+
+!src/box2d/lib/
